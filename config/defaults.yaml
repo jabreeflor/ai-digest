@@ -1,0 +1,35 @@
+# Shipped seed list — well-known AI builders. Referenced if sources.yaml is missing an entry.
+# Override by editing config/sources.yaml directly.
+
+x_defaults:
+  - karpathy
+  - simonw
+  - swyx
+  - sama
+  - jxnlco
+  - emollick
+  - ylecun
+  - ilyasut
+  - drjimfan
+  - aidan_mclau
+  - mmitchell_ai
+  - thesephist
+  - jeremyphoward
+  - hardmaru
+  - fchollet
+
+youtube_defaults:
+  - { handle: "@AnthropicAI", channel_id: "UCrDwWp7EBBv4NwvScIpBDOA" }
+  - { handle: "@TwoMinutePapers", channel_id: "UCbfYPyITQ-7l4upoX8nvctg" }
+  - { handle: "@YannicKilcher", channel_id: "UCZHmQk67mSJgfCCTn7xBfew" }
+  - { handle: "@AndrejKarpathy", channel_id: "UCnM7jDs0xIxM4DOGxUbedcA" }
+  - { handle: "@aiDotEngineer", channel_id: "UC5vAzh_njBdiDrShPe8aPiA" }
+  - { handle: "@GoogleDeepMind", channel_id: "UCP7jMXSY2xbc3KCAE0MHQ-A" }
+
+podcasts_defaults:
+  - { name: "Latent Space", rss: "https://api.substack.com/feed/podcast/1084089.rss" }
+  - { name: "Dwarkesh Podcast", rss: "https://feeds.megaphone.fm/dwarkesh" }
+  - { name: "No Priors", rss: "https://feeds.megaphone.fm/conviction-nopriors" }
+  - { name: "Lex Fridman", rss: "https://lexfridman.com/feed/podcast/" }
+  - { name: "Hard Fork (NYT)", rss: "https://feeds.simplecast.com/E5MNf5Gx" }
+  - { name: "The TWIML AI Podcast", rss: "https://twimlai.com/feed/podcast" }

@@ -1,0 +1,8 @@
+# Auto-discovered candidate sources awaiting review.
+# Run `/ai-digest discover` to populate this file.
+# Promote entries you want by adding them to config/sources.yaml,
+# or run: /ai-digest add x:<handle>  (or yt: / podcast:)
+# Rejected entries are tracked in state/discoveries-history.json.
+
+candidates: []
+last_discovery_run: null

@@ -1,0 +1,22 @@
+{
+  "name": "ai-digest",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Follow builders, not influencers — AI digest via X, YouTube, podcasts, and GitHub Trending",
+  "bin": {
+    "ai-digest": "./src/cli.js"
+  },
+  "scripts": {
+    "fetch": "node src/cli.js",
+    "render": "node src/render.js",
+    "discover": "node src/cli.js discover"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "linkedom": "^0.18.10"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

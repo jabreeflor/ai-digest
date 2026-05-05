@@ -1,0 +1,42 @@
+window_default: 7d
+
+github_trending:
+  langs: [python, typescript, all]
+  since: weekly
+  ai_keywords:
+    - llm
+    - agent
+    - rag
+    - prompt
+    - claude
+    - gpt
+    - transformer
+    - embedding
+    - mcp
+    - diffusion
+    - inference
+    - finetune
+
+x:
+  - karpathy
+  - simonw
+  - swyx
+  - sama
+  - jxnlco
+  - emollick
+  - ylecun
+  - ilyasut
+  - drjimfan
+  - aidan_mclau
+
+youtube:
+  - { handle: "@AnthropicAI", channel_id: "UCrDwWp7EBBv4NwvScIpBDOA" }
+  - { handle: "@TwoMinutePapers", channel_id: "UCbfYPyITQ-7l4upoX8nvctg" }
+  - { handle: "@YannicKilcher", channel_id: "UCZHmQk67mSJgfCCTn7xBfew" }
+  - { handle: "@AndrejKarpathy", channel_id: "UCYO_jab_esuFRV4b17AJtAw" }
+  - { handle: "@GoogleDeepMind", channel_id: "UCP7jMXSY2xbc3KCAE0MHQ-A" }
+
+podcasts:
+  - { name: "Latent Space", rss: "https://api.substack.com/feed/podcast/1084089.rss" }
+  - { name: "Dwarkesh Podcast", rss: "https://api.substack.com/feed/podcast/spotify/a1cf8c47-901a-4209-9566-4d5bb473fe52/69345.rss" }
+  - { name: "Lex Fridman", rss: "https://lexfridman.com/feed/podcast/" }

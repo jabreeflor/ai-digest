@@ -1,0 +1,8 @@
+node_modules/
+output/
+state/
+.env
+*.log
+.DS_Store
+digest-data.json
+output/run-*.json
